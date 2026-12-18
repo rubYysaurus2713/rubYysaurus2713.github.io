@@ -18,9 +18,6 @@ Plain HTML pages. They need no build step and no installs.
 3. Replace that whole `<div data-picture-slot ...>Your photo</div>` with:
    `<img src="images/me.jpg" alt="Rubaita Younus Aurthi" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 999px 999px 28px 28px">`
 
-## Add your CV
-Save your CV as `cv.pdf` in this folder. The "Download CV" button already points to it.
-
 ## Write a new post or vlog
 1. Copy `post-template.html` and rename it, e.g. `pfas-kd-model.html`.
 2. Replace the bracketed text, the title and the code block.

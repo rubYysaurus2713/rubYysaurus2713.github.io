@@ -4,7 +4,11 @@ Plain HTML pages. They need no build step and no installs.
 
 | File | Page |
 |---|---|
-| index.html | Home: intro, education, research, awards, latest, contact |
+| index.html | Home (introduction) |
+| education.html, experience.html, leadership.html | Education, Experience, Leadership |
+| research.html | Research, with animations |
+| awards.html | Awards & latest news |
+| contact.html | Contact |
 | blog.html | Blog & Vlog |
 | post-template.html | Template for one blog or vlog post |
 
